@@ -1,0 +1,11 @@
+torch
+transformers
+peft
+accelerate
+pandas
+scikit-learn
+pyyaml
+matplotlib
+numpy
+tqdm
+safetensors
