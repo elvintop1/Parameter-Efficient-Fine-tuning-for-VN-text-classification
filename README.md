@@ -172,15 +172,6 @@ outputs/phobert_lora_vn_textcls/
 └── sweep_summary.csv
 ```
 
-## Notes for a stronger CV / report
-
-When you have real results, add:
-- trainable parameter ratio
-- macro-F1 difference between full FT and LoRA
-- best LoRA rank
-- confusion matrix or class-wise F1
-- an error analysis paragraph about Vietnamese slang, abbreviations, or domain mismatch
-
 ## Typical extensions
 
 - add multilingual baselines such as XLM-R
